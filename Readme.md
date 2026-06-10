@@ -13,9 +13,10 @@ This project focuses on the development, containerization, and automated deploym
 
 ## Documentation Links
 
-- [DevOps Architecture](https://www.google.com/search?q=docs/devops.md)
-- [Data Management](https://www.google.com/search?q=docs/DATA.md)
-- [Backend Specifications](https://www.google.com/search?q=docs/BE.md)
+- [DevOps Architecture](docs/devops.md)
+- [Data Management](docs/DATA.md)
+- [Backend Specifications](docs/BE.md)
+- [Image Description](pics/filename.png)
 
 ## Project Phases
 
