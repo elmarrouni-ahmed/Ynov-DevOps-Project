@@ -1,11 +1,33 @@
-# EduTrack Analytics : Plateforme d’Analyse de Performance des Étudiants
+# Project Documentation: Automated Deployment System
 
 ---
 
-- **Auteur :** Ahmed El Marrouni
-- **Institution :** Ynov Campus (2025-2026)
-- **Classe :** B3 - AI & Data Engineering
-- **Module :** Project Specialization
+**Author:** Ahmed El Marrouni
+**Institution:** Ynov Campus (2025-2026)
+**Class:** B3 - AI & Data Engineering
+**Module:** DevOps Project Assignment
 
-520a847af05b4c71b5787f0b880e2c11
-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
+## Project Overview
+
+This project focuses on the development, containerization, and automated deployment of a web application. It implements a full DevOps workflow utilizing GitLab CI/CD, Docker, and Jenkins.
+
+## Documentation Links
+
+- [DevOps Architecture](https://www.google.com/search?q=docs/devops.md)
+- [Data Management](https://www.google.com/search?q=docs/DATA.md)
+- [Backend Specifications](https://www.google.com/search?q=docs/BE.md)
+
+## Project Phases
+
+1. **Phase 1:** Repository setup and version control best practices.
+2. **Phase 2:** GitLab CI/CD pipeline implementation (Dependencies, Tests, Build).
+3. **Phase 3:** Docker containerization and image registry management.
+4. **Phase 4:** Automated deployment using Bash scripting.
+
+## Technical Stack
+
+- **Version Control:** GitLab
+- **CI/CD:** GitLab CI/CD & Jenkins
+- **Containerization:** Docker & Docker Compose
+- **Scripting:** Bash
+- **Configuration:** YAML
